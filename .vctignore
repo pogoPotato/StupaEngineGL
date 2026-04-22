@@ -1,0 +1,7 @@
+/build
+# .env
+/external
+# /External <--commented by new me idk why i had a .env but then i remembered .vct creates this by default
+# was planning to remove this file but naan 
+# i did remove the bind .st file and added cmake for ease
+# also idk why it is making this file as md file ?? in my linux machine
